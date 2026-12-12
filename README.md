@@ -20,8 +20,8 @@ Eight hands-on labs and one bonus notebook explore how to store, move and analys
 
 ## Run a lab in Google Colab
 
-1. Download the repository using **Code â Download ZIP** and extract it.
-2. Open [Google Colab](https://colab.research.google.com/) and select **File â Upload notebook**. Choose one `.ipynb` file.
+1. Download the repository using **Code Download ZIP** and extract it.
+2. Open [Google Colab](https://colab.research.google.com/) and select **File Upload notebook**. Choose one `.ipynb` file.
 3. Start a fresh Python CPU runtime for each lab. Run the cells in order. The Hadoop setup cells can take several minutes.
 4. When prompted, upload the files listed below from the extracted `data/` folder. Colab stores runtime files under `/content`. If the runtime resets, rerun setup and upload the files again.
 
@@ -39,6 +39,6 @@ Eight hands-on labs and one bonus notebook explore how to store, move and analys
 
 ## Check your results
 
-- **Customer joins** â Four customers have no orders and one customer has two. A left join on customer ID should therefore return eight rows for seven customers.
-- **Network traffic** â Lab 6 uses a sample with **494,021 records**. Lab 8 uses the full dataset with **4,898,431 records**. If Lab 8 reports the smaller count, check which file you uploaded.
-- **RDD and DataFrame comparison** â Lab 8 checks each pair of answers on the same input. For grouped counts, compare the values for each key because Spark can return rows in different orders.
+- **Customer joins** Four customers have no orders and one customer has two. A left join on customer ID should therefore return eight rows for seven customers.
+- **Network traffic** Lab 6 uses a sample with **494,021 records**. Lab 8 uses the full dataset with **4,898,431 records**. If Lab 8 reports the smaller count, check which file you uploaded.
+- **RDD and DataFrame comparison** Lab 8 checks each pair of answers on the same input. For grouped counts, compare the values for each key because Spark can return rows in different orders.
